@@ -55,7 +55,7 @@ export function parseQuiz(src: string) {
   }
 }
 
-export const quizKeyOf = (path: string) => path.match(/course\/(module-[^/]+|final-quiz)/)?.[1]
+export const quizKeyOf = (path: string) => path.match(/course\/(module-[^/]+|final-quiz|book\/ch0\d)\//)?.[1] ?? path.match(/course\/(final-quiz)/)?.[1]
 
 export function quizPlugin(): Plugin {
   return {
