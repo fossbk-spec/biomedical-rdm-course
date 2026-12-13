@@ -7,7 +7,7 @@ export default defineConfig({
   description: 'Quản lý dữ liệu nghiên cứu y sinh',
   lang: 'vi',
   base: '/biomedical-rdm-course/',
-  srcExclude: ['README.md', 'CONTRIBUTING.md', 'AGENTS.md', 'docs/**', 'node_modules/**'],
+  srcExclude: ['README.md', 'CONTRIBUTING.md', 'AGENTS.md', 'docs/**', 'node_modules/**', 'course/rdm-case-study-drmayday-*.md'],
   vite: { plugins: [quizPlugin()] },
   markdown: {
     config: (md) => {
