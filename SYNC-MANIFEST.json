@@ -1,0 +1,231 @@
+{
+  "export_manifest_id": "preview-2026-12-24-c9445cacf6c6",
+  "sources": [
+    {
+      "path": "docs/appendices/fhir-omop-lab-notes.md",
+      "source_sha256": "cb17f1d5ba5e082ef3bcf0a8f82d9ff378bb31f8780bba838d0a9f59000e4e0a"
+    },
+    {
+      "path": "docs/appendices/funder-templates.md",
+      "source_sha256": "6e5a5fc7504b0f120982f8a09e6156c26898dd2ae573b842c94414a9bf2aab8f"
+    },
+    {
+      "path": "docs/appendices/legal.md",
+      "source_sha256": "b013b2d96202ca9ccdd6fc4be1c2787ae7aea9b9b16a841ad79ecc9cbf0f448b"
+    },
+    {
+      "path": "docs/appendices/privacy-lab-notes.md",
+      "source_sha256": "6be32946bf81efeccf4af6b61a7a1fb0c7a8bce05991576ea842bf95f0633136"
+    },
+    {
+      "path": "docs/appendices/quality-ai-lab-notes.md",
+      "source_sha256": "aa8e0af71e915455e1b7c936984b0abdbfc9fdfd8517d76089569895d314e8e7"
+    },
+    {
+      "path": "docs/appendices/redcap-lab-notes.md",
+      "source_sha256": "4cc155543d3c0fd847ad5fb3f052db2244855484bb6c5df4afb3d3a9b7fb24d7"
+    },
+    {
+      "path": "docs/appendices/retention.md",
+      "source_sha256": "1b4cc2cdfaf4c082dd49d3b86c21f390948faed6cfb6b05bc860669f2cbb234b"
+    },
+    {
+      "path": "docs/appendices/standards.md",
+      "source_sha256": "03956689f5e2f08ee9abff66930698733357720894e2962dba62eaaa8b86bdb6"
+    },
+    {
+      "path": "docs/chapters/ch01_overview_and_dmp.md",
+      "source_sha256": "ae494b6b2f68439beca2b80d5767df16376f36bc3af7c643328be2a9893a49a7"
+    },
+    {
+      "path": "docs/chapters/ch02_collection_and_redcap.md",
+      "source_sha256": "b51bb6f4333e8b11d9f5940e3857bc440b2ec5edc7e12454cb2900c30e542bc8"
+    },
+    {
+      "path": "docs/chapters/ch03_standards_cdisc_fhir_omop.md",
+      "source_sha256": "622676c64788fae0d84aa50b132855a639ac792802b940b001ff73ff7342ed72"
+    },
+    {
+      "path": "docs/chapters/ch04_quality_and_imputation.md",
+      "source_sha256": "41f8d903810f89673250bd365eba7dc6d20b88f99139be7752d462f6ba40da5b"
+    },
+    {
+      "path": "docs/chapters/ch05_privacy_and_deidentification.md",
+      "source_sha256": "375670c7da032359db368f609890a199b11f8ebf66e5c92e70c63998f9256fd1"
+    },
+    {
+      "path": "docs/chapters/ch06_fair_and_ai_ready.md",
+      "source_sha256": "5b226608f23fc8f853bec183ca7a903f42fe3fa3aa9dda6ee1dad7a42fa5ffac"
+    },
+    {
+      "path": "docs/chapters/ch07_reproducibility_and_software.md",
+      "source_sha256": "0e7c12d24287a04d4ff03a110b03c2d1166d63a977c79c8d091e6b16f6806398"
+    },
+    {
+      "path": "docs/chapters/ch08_vietnam_governance_and_law.md",
+      "source_sha256": "9d9055c15be61ce29fff48bfdd605719e48f88ea7bb5e3613fed6626a61e0c51"
+    },
+    {
+      "path": "docs/chapters/ch09_integration_and_synthesis.md",
+      "source_sha256": "0e702f68937757096642fd240d61669d5e5a78e625923dcc72a9b77e5a0eaaf5"
+    },
+    {
+      "path": "PREVIEW-STATUS.md",
+      "source_sha256": "3f5b0c24180d2ea2c9e1ee34e590dbb78d4ab8eb0f94e9c7936078ae607544ea"
+    },
+    {
+      "path": "references/references.bib",
+      "source_sha256": "2e1bf151c89c2ff86de6084e568170e4f059efb59c78a0af474fa1d02fa0782a"
+    },
+    {
+      "path": "book/docs/chapters/ch01_overview_and_dmp.md",
+      "source_sha256": "c3450b82fd0d41d4ec46090345a75f745a2aedc309b9d0a2af6f2e8cc0f72bb2"
+    },
+    {
+      "path": "book/docs/chapters/ch02_collection_and_redcap.md",
+      "source_sha256": "0ea584e2e284765aff9e6baf1513a727b1573ce20d29617c32fcb802c66feb27"
+    },
+    {
+      "path": "book/docs/chapters/ch03_standards_cdisc_fhir_omop.md",
+      "source_sha256": "1110cef3c8e2ed90bf28a828d60252db204f5c4b9deeff373b59bf2ae85a93ba"
+    },
+    {
+      "path": "book/docs/chapters/ch04_quality_and_imputation.md",
+      "source_sha256": "c976fb143c8437bf0fcb9af0f4d4abf63ec978b9b73f95c55840b24cc2d896cd"
+    },
+    {
+      "path": "book/docs/chapters/ch05_privacy_and_deidentification.md",
+      "source_sha256": "30304fb75688a87fea5b98bf7e7c4ff8bf37199c3c4745869ca6c26ff5e03eb3"
+    },
+    {
+      "path": "book/docs/chapters/ch06_fair_and_ai_ready.md",
+      "source_sha256": "7d9c519358e809d42fd44dcf3e02f61a5116d96c8c7bf2b3a94ed960c1a77f79"
+    },
+    {
+      "path": "book/docs/chapters/ch07_reproducibility_and_software.md",
+      "source_sha256": "10e8eae910daeb273783bf43fbc5373f686e421f9f59a550eb3dd3299d147028"
+    },
+    {
+      "path": "book/docs/chapters/ch08_vietnam_governance_and_law.md",
+      "source_sha256": "ee8b497c1ba0555abca8fbc5ad31217b073b84a3c1d927b0f3dfd8d47e73509c"
+    },
+    {
+      "path": "book/docs/chapters/ch09_integration_and_synthesis.md",
+      "source_sha256": "6c23e05514cc19bdc6040d8c86dd6eb5d040fbb091919acfe0f8850661f381e1"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "course/book/appendices/fhir-omop-lab-notes.md",
+      "output_sha256": "dcf4bf72fc47949466c6d823e2c524ab8b44fd431cff58ef20dbceda83cd4599"
+    },
+    {
+      "path": "course/book/appendices/funder-templates.md",
+      "output_sha256": "d7fefee5ab1c6cb417fdbdece1a53cd7d73bc40e39da80589bca6984dddd3bf8"
+    },
+    {
+      "path": "course/book/appendices/legal.md",
+      "output_sha256": "25ed92e445b0f5d44fe8b71689c98ea06b2314daac22cf4c471f1175fe0c92ab"
+    },
+    {
+      "path": "course/book/appendices/privacy-lab-notes.md",
+      "output_sha256": "9747696c1c2c08b12602f6d440fc110a8f39b909084509f3fe1a391130daa777"
+    },
+    {
+      "path": "course/book/appendices/quality-ai-lab-notes.md",
+      "output_sha256": "1aff6f4884532c5ccb2c977d87f3434a5cdd09d437cf525c97779f09d2cdec2c"
+    },
+    {
+      "path": "course/book/appendices/redcap-lab-notes.md",
+      "output_sha256": "c5ff22ff43fa96876af0fca4efc34089753b85d1d7aaa70713352c8544f15b1a"
+    },
+    {
+      "path": "course/book/appendices/retention.md",
+      "output_sha256": "d0ef9ebc739b326c06f7f57ca2522d23092665a6da1a6cb7438c2d65b8f57952"
+    },
+    {
+      "path": "course/book/appendices/standards.md",
+      "output_sha256": "057b46f6cf55e455c0ab83958b271c2360f46d76a42dae5e6ee76027eb380691"
+    },
+    {
+      "path": "course/book/ch01.md",
+      "output_sha256": "f82f800b364733266d12a35a9ea7e89172c0bcf941550cc8d5cd76668f925222"
+    },
+    {
+      "path": "course/book/ch01/quiz.md",
+      "output_sha256": "475e85c632e78d8b44422d41864b77791a5c16b10ae6f1745cfb62f7f81ce59c"
+    },
+    {
+      "path": "course/book/ch02.md",
+      "output_sha256": "ee44002475002d2aaafcc2821b76b1fb85184b2fae82f18de58c1e39bca7b904"
+    },
+    {
+      "path": "course/book/ch02/quiz.md",
+      "output_sha256": "0effa18e7820c11f59208574064ee77e55e5cdb024aed767fba6dfa9f2981824"
+    },
+    {
+      "path": "course/book/ch03.md",
+      "output_sha256": "95a1b205b1f1fe460b99390520c7ba146cc5b0fa646859d0a10c6f1fc67d5c16"
+    },
+    {
+      "path": "course/book/ch03/quiz.md",
+      "output_sha256": "bbad2b43f0fb77b32151cefc577e2aa8b56fa59658531ad3dee8db6471df9f19"
+    },
+    {
+      "path": "course/book/ch04.md",
+      "output_sha256": "6e7f9d241e7713b66659bdf4998e7d398fef8d3cb9ae171e6b881569c95b8dcd"
+    },
+    {
+      "path": "course/book/ch04/quiz.md",
+      "output_sha256": "8c168d8e2f79f2e289cc9de0fd0d47331342f757d73c79db705b2fabf7266cc3"
+    },
+    {
+      "path": "course/book/ch05.md",
+      "output_sha256": "7025f615eeecefd15e0effe28754e48537745796a25f877eb7a6787e5f3ad8db"
+    },
+    {
+      "path": "course/book/ch05/quiz.md",
+      "output_sha256": "9c53fe5bf1ef881be39bdf1b258d9ca98e5d783da6f01ccdd2e97cba7203721b"
+    },
+    {
+      "path": "course/book/ch06.md",
+      "output_sha256": "d1e599b6f6f822ad4efcb61aa85a77fddc8fa59f9ca2a7cb9a062660913580c1"
+    },
+    {
+      "path": "course/book/ch06/quiz.md",
+      "output_sha256": "bcf8f8fe9a5a49dca7ec65af5d48f6cb459171b0c26748436b7f95b6ee90ff8c"
+    },
+    {
+      "path": "course/book/ch07.md",
+      "output_sha256": "57de42645591a90c90f66c9953b72e180ef0653c18a1b68c2409aa36479f9ee5"
+    },
+    {
+      "path": "course/book/ch07/quiz.md",
+      "output_sha256": "04b0988123e53b49801cdfc394aec986e1f90f916264035ce57b283de4c54650"
+    },
+    {
+      "path": "course/book/ch08.md",
+      "output_sha256": "a3a6d01f23cfe2819beea93e3d4ff6488276c536a70be6ccd508e9573e38d86d"
+    },
+    {
+      "path": "course/book/ch08/quiz.md",
+      "output_sha256": "219ca323f04b9c2c4108d9b8f6a10302404edb937b60f987d2cd4bdaf05f5da3"
+    },
+    {
+      "path": "course/book/ch09.md",
+      "output_sha256": "192abbb0124c3c211b8cbf02c6b475e43f1200c16419a196fc56b629374a7459"
+    },
+    {
+      "path": "course/book/ch09/quiz.md",
+      "output_sha256": "8bea787711ff1bf8afc0d28e7e2e7de43fb97b350dae6a4246b1c6ecc80cc80b"
+    },
+    {
+      "path": "course/book/index.md",
+      "output_sha256": "1821bf1a93f69137ed8cef3d8308f83d670758133d35789a705e1bc025090e46"
+    },
+    {
+      "path": "course/book/references.md",
+      "output_sha256": "4e599fe20a50702d6e43c8bb1088c4a557afa305aea4d683799a13ec23a6c643"
+    }
+  ]
+}
