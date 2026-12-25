@@ -32,6 +32,7 @@ export default defineConfig({
     nav: [
       { text: 'Đề cương', link: '/course/book/syllabus' },
       { text: 'Giáo trình đầy đủ', link: '/course/book/' },
+      { text: 'Sách 9 chương (bản nháp)', link: 'https://fossbk-spec.github.io/biomedical-rdm-web/' },
       { text: 'Nguồn khoa học', link: 'https://github.com/fossbk-spec/biomedical-rdm' },
     ],
     sidebar: [
